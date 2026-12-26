@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="name desc">
+  <title id="name">SystemPanel</title>
+  <desc id="desc">Windows 桌面监控条示例，显示 CPU、内存、GPU 占用率和处理器温度。</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".4">
+      <stop stop-color="#102a41"/><stop offset=".48" stop-color="#0c1428"/><stop offset="1" stop-color="#211d42"/>
+    </linearGradient>
+    <linearGradient id="wave">
+      <stop stop-color="#54e6ff"/><stop offset=".38" stop-color="#449cf8" stop-opacity=".15"/>
+      <stop offset=".62" stop-color="#9574ff" stop-opacity=".15"/><stop offset="1" stop-color="#d3a5ff"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#adcfff" opacity=".13"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="330" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" font-family="Segoe UI,Arial,sans-serif">
+    <rect width="1200" height="330" fill="url(#sky)"/>
+    <rect width="1200" height="330" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#wave)" opacity=".42">
+      <path d="M-10 68 C190 70 164 380 580 355 S1010 42 1210 82"/>
+      <path d="M-10 77 C190 86 164 375 580 357 S1010 62 1210 90"/>
+      <path d="M-10 86 C190 102 164 370 580 359 S1010 82 1210 98"/>
+      <path d="M-10 95 C190 118 164 365 580 361 S1010 102 1210 106"/>
+      <path d="M-10 104 C190 134 164 360 580 363 S1010 122 1210 114"/>
+      <path d="M-10 113 C190 150 164 355 580 365 S1010 142 1210 122"/>
+      <path d="M-10 122 C190 166 164 350 580 367 S1010 162 1210 130"/>
+      <path d="M-10 131 C190 182 164 345 580 369 S1010 182 1210 138"/>
+      <path d="M-10 140 C190 198 164 340 580 371 S1010 202 1210 146"/>
+      <path d="M-10 149 C190 214 164 335 580 373 S1010 222 1210 154"/>
+      <path d="M-10 158 C190 230 164 330 580 375 S1010 242 1210 162"/>
+      <path d="M-10 167 C190 246 164 325 580 377 S1010 262 1210 170"/>
+      <path d="M-10 176 C190 262 164 320 580 379 S1010 282 1210 178"/>
+      <path d="M-10 185 C190 278 164 315 580 381 S1010 302 1210 186"/>
+      <path d="M-10 194 C190 294 164 310 580 383 S1010 322 1210 194"/>
+      <path d="M-10 203 C190 310 164 305 580 385 S1010 342 1210 202"/>
+      <path d="M-10 212 C190 326 164 300 580 387 S1010 362 1210 210"/>
+      <path d="M-10 221 C190 342 164 295 580 389 S1010 382 1210 218"/>
+      <path d="M-10 230 C190 358 164 290 580 391 S1010 402 1210 226"/>
+      <path d="M-10 239 C190 374 164 285 580 393 S1010 422 1210 234"/>
+      <path d="M-10 248 C190 390 164 280 580 395 S1010 442 1210 242"/>
+    </g>
+    <g stroke-width="12" stroke-linecap="round">
+      <path d="M362 105V83" stroke="#62e8ff"/>
+      <path d="M383 105V57" stroke="#ffd174"/>
+      <path d="M404 105V72" stroke="#c5a4ff"/>
+    </g>
+    <text x="436" y="109" font-size="76" font-weight="700" letter-spacing="-3" fill="#f7faff">SystemPanel</text>
+    <text x="600" y="161" font-size="21" text-anchor="middle" fill="#c1cfe6" letter-spacing="2" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">Windows 桌面监控条　·　联想拯救者风扇控制</text>
+    <g transform="translate(148 251)" font-size="21" font-weight="600" fill="#fff">
+      <g transform="translate(0 0)">
+        <text fill="#62e8ff">CPU</text>
+        <path d="M62 -7h118" stroke="#ffffff" stroke-opacity=".28" stroke-width="7" stroke-linecap="round"/>
+        <path d="M62 -7h31" stroke="#62e8ff" stroke-width="7" stroke-linecap="round"/>
+        <text x="197">26%</text>
+      </g>
+      <g transform="translate(267 0)">
+        <text fill="#ffd174">RAM</text>
+        <path d="M62 -7h118" stroke="#ffffff" stroke-opacity=".28" stroke-width="7" stroke-linecap="round"/>
+        <path d="M62 -7h84" stroke="#ffd174" stroke-width="7" stroke-linecap="round"/>
+        <text x="197">71%</text>
+      </g>
+      <g transform="translate(534 0)">
+        <text fill="#c5a4ff">GPU</text>
+        <path d="M62 -7h118" stroke="#ffffff" stroke-opacity=".28" stroke-width="7" stroke-linecap="round"/>
+        <path d="M62 -7h49" stroke="#c5a4ff" stroke-width="7" stroke-linecap="round"/>
+        <text x="197">42%</text>
+      </g>
+      <path d="M809 -8v-10a4 4 0 0 1 8 0v10a7 7 0 1 1-8 0M813 -13v11" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="833">52°C</text>
+    </g>
+  </g>
+</svg>
