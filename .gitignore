@@ -1,0 +1,16 @@
+.verify/
+.packages/
+*.zip
+*.exe
+*.dll
+*.log
+*.ini
+*.bak
+*.pdb
+*.task.xml
+sample.txt
+sample.png
+.vs/
+bin/
+obj/
+SystemPanel/README.md
