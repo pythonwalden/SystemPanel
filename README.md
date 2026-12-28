@@ -9,7 +9,9 @@
   <a href="https://github.com/pythonwalden/SystemPanel/issues">反馈问题</a>
 </p>
 
-**SystemPanel** 把 CPU、内存、GPU 占用率和 CPU 温度排成一行，固定在主屏顶部。回到桌面就能看到，打开应用时窗口会自然盖住它。背景全透明，鼠标可以直接点到下方的桌面图标。
+**SystemPanel** 是常驻 Windows 桌面的硬件监控条。它在主屏顶部显示 CPU、内存和 GPU 占用率以及 CPU 温度，鼠标点击可穿透到桌面，普通应用窗口可以覆盖它。
+
+硬件采样和风扇控制分别实现。程序先检测联想 GameZone WMI 接口，仅在兼容机型上启用拯救者风扇控制。具体实现见 [Services.cs](SystemPanel/Services.cs)。
 
 <details>
 <summary>查看程序原始预览与读数说明</summary>
