@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/header.svg" width="100%" alt="SystemPanel · Windows 桌面监控条与联想拯救者风扇控制，图中为示例读数">
+<img src="docs/project-cover.png" width="100%" alt="桌面监控条 · SystemPanel">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="https://github.com/pythonwalden/SystemPanel/issues">反馈问题</a>
 </p>
 
-**SystemPanel** 是常驻 Windows 桌面的硬件监控条。它在主屏顶部显示 CPU、内存和 GPU 占用率以及 CPU 温度，鼠标点击可穿透到桌面，普通应用窗口可以覆盖它。
+**SystemPanel** 在 Windows 主屏顶部显示 CPU、内存和 GPU 占用率及 CPU 温度。监控条允许鼠标点击穿透，普通窗口可以覆盖它。
 
 硬件采样和风扇控制分别实现。程序先检测联想 GameZone WMI 接口，仅在兼容机型上启用拯救者风扇控制。具体实现见 [Services.cs](SystemPanel/Services.cs)。
 
